@@ -1,0 +1,37 @@
+{
+  "name": "thepiratebay-react",
+  "version": "0.1.0",
+  "description": "The Pirate Bay API for React",
+  "main": "index.ts",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ppajer/thepiratebay-react.git"
+  },
+  "keywords": [
+    "thepiratebay",
+    "piratebay",
+    "pirate",
+    "bay",
+    "api",
+    "react",
+    "provider"
+  ],
+  "author": "ppajer",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ppajer/thepiratebay-react/issues"
+  },
+  "homepage": "https://github.com/ppajer/thepiratebay-react#readme",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.0.5"
+  }
+}
